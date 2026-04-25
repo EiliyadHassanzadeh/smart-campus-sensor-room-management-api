@@ -2,3 +2,5 @@
 /.idea/
 /.netbeans/
 *.class
+.DS_Store
+~$*
